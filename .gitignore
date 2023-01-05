@@ -4,4 +4,6 @@ _example
 /data/housing
 /data/iris
 /data/mnist
+/data/spam_email
+/data/titanic
 /data/image_segmentation.jpg

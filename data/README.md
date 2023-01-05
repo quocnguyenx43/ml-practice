@@ -3,4 +3,6 @@ something very large:
 * `\housing`
 * `\iris`
 * `\mnist`
+* `\spam_email`
+* `\titanic`
 * `\image_segmentation.jpg`
